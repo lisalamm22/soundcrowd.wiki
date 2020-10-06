@@ -23,7 +23,7 @@
 | artist_id   | string    | not null, indexed, foreign key |
 | genre       | string    | not null                       |
 | description | text      |                                |
-| audio_url   | string    | not null                       |
+| audio_url   | string    | not null, unique               |
 | image_url   | string    |                                |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
