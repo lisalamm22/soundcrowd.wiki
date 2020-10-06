@@ -28,6 +28,20 @@
         email: "guestuser@yahoo.com",
       }
     },
+    comments: {
+      123: {
+        id: 123,
+        body: "bringing sunshine to my morning", 
+        songId: 3,
+        authorId: 25
+      },
+      246: {
+        id: 246,
+        body: "did we find unicorns?",
+        songId: 1,
+        authorId: 11
+      }
+    },
   },
   ui: {
     loading: true/false
