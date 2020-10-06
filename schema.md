@@ -25,7 +25,6 @@
 | description | text      |                                |
 | audio_url   | string    | not null                       |
 | image_url   | string    |                                |
-| album_id    | integer   | foreign key                    |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
