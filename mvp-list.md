@@ -14,15 +14,15 @@ SoundCrowd, a SoundCloud clone, is a music media application that allows users t
   + Users can retrieve songs by artist name or song name
   + Logged in users can edit or delete existing songs
 
-### 4. Playing songs with progress bar with continuous play (10/18/2020, 2 days)
+### 4. Playing songs with progress bar with continuous play (10/20/2020, 2 days)
   + Users can listen to audio tracks
   + Progress bar at the bottom of the page indicates progress and allows users to pause, play, fast forward, or rewind
 
-### 5. Comments (10/20/2020, 2 days)
+### 5. Comments (10/22/2020, 2 days)
   + Logged in users can leave comments on song page
   + Logged in users can edit or delete their own comments
 
-### 6. User Pages (10/22/2020, 2 days)
+### 6. User Pages (10/24/2020, 2 days)
   + User pages will display all audio tracks they have uploaded
 
 ### 7. Production README (10/24/2020, 0.5 days)
