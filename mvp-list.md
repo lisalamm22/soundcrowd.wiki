@@ -10,7 +10,7 @@ SoundCrowd, a SoundCloud clone, is a music media application that allows users t
   + Users can't use certain features without logging in (adding comments, liking songs, creating playlists)
 
 ### 3. Song CRUD (10/16/2020, 2 days)
-  + Logged in users can create songs
+  + Logged in users can upload songs
   + Users can retrieve songs by artist name or song name
   + Logged in users can edit or delete existing songs
 
