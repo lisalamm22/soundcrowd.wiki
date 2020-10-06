@@ -25,7 +25,4 @@ SoundCrowd, a SoundCloud clone, is a music media application that allows users t
 ### 6. User Pages (10/22/2020, 2 days)
   + User pages will display all audio tracks they have uploaded
 
-### 7. Likes (10/23/2020, 1 day)
-  + Logged users can like songs
-
 ### 7. Production README (10/24/2020, 0.5 days)
