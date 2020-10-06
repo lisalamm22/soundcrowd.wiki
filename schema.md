@@ -16,31 +16,31 @@
 
 ## `songs`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| title       | string    | not null                       |
-| artist_id   | string    | not null, indexed, foreign key |
-| genre       | string    | not null                       |
-| description | text      |                                |
-| audio_url   | string    | not null, unique               |
-| image_url   | string    |                                |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, primary key          |
+| `title`       | string    | not null                       |
+| `artist_id`   | string    | not null, indexed, foreign key |
+| `genre`       | string    | not null                       |
+| `description` | text      |                                |
+| `audio_url`   | string    | not null, unique               |
+| `image_url`   | string    |                                |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 
 - `artist_id` references `users`
 - index on `artist_id`
 
 ## `comments`
 
-| column name | data type | details                        |
-|-------------|-----------|--------------------------------|
-| id          | integer   | not null, primary key          |
-| body        | string    | not null                       |
-| song_id     | integer   | not null, indexed, foreign key |
-| author_id   | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `body`       | string    | not null                       |
+| `song_id`    | integer   | not null, indexed, foreign key |
+| `author_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
 
 - `author_id` references `users`
 - `song_id` references `songs`
