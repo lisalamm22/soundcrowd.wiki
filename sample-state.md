@@ -6,25 +6,33 @@
         id: 1,
         title: "Over the Rainbow",
         artistId: 11,
+        genre: 'Classics',
+        description: 'Always a hit'
       },
       2: {
         id: 2,
         title: "Blue Skies",
         artistId: 25,
+        genre: 'New EDM',
+        description: 'Feel good electro jazz'
       },
       3: {
         id: 3,
         title: "Walking on Sunshine",
         artistId: 11,
+        genre: '2000's Pop',
+        description: 'Disney channel classic'
       }
     },
     users: {
       11: {
         id: 11,
+        username: 'HappyGoLucky'
         email: "whothis@gmail.com",      
       },
       25: {
         id: 25,
+        username: 'DJBloo'
         email: "guestuser@yahoo.com",
       }
     },
