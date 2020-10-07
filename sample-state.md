@@ -7,33 +7,41 @@
         title: "Over the Rainbow",
         artistId: 11,
         genre: 'Classics',
-        description: 'Always a hit'
+        description: 'Always a hit',
+        songURL: ,
+        albumCoverURL: ,
       },
       2: {
         id: 2,
         title: "Blue Skies",
         artistId: 25,
         genre: 'New EDM',
-        description: 'Feel good electro jazz'
+        description: 'Feel good electro jazz',
+        songURL: ,
+        albumCoverURL: ,
       },
       3: {
         id: 3,
         title: "Walking on Sunshine",
         artistId: 11,
         genre: '2000s Pop',
-        description: 'Disney channel classic'
+        description: 'Disney channel classic',
+        songURL: ,
+        albumCoverURL: ,
       }
     },
     users: {
       11: {
         id: 11,
         username: 'HappyGoLucky',
-        email: "whothis@gmail.com",      
+        email: "whothis@gmail.com",
+        profileImageURL: ,
       },
       25: {
         id: 25,
         username: 'DJBloo',
         email: "guestuser@yahoo.com",
+        profileImageURL: ,
       }
     },
     comments: {
@@ -52,7 +60,7 @@
     },
   },
   ui: {
-    loading: true/false
+    modal: true/false
   },
   errors: {
     login: ["Incorrect email/password combination"],
