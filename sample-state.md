@@ -27,12 +27,12 @@
     users: {
       11: {
         id: 11,
-        username: 'HappyGoLucky'
+        username: 'HappyGoLucky',
         email: "whothis@gmail.com",      
       },
       25: {
         id: 25,
-        username: 'DJBloo'
+        username: 'DJBloo',
         email: "guestuser@yahoo.com",
       }
     },
