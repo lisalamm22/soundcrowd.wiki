@@ -20,7 +20,7 @@
         id: 3,
         title: "Walking on Sunshine",
         artistId: 11,
-        genre: '2000's Pop',
+        genre: '2000s Pop',
         description: 'Disney channel classic'
       }
     },
