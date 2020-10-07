@@ -2,7 +2,7 @@
 
 SoundCrowd, a SoundCloud clone, is a music media application that allows users to publicly share music and audio that the community can listen, like, and comment.
 
-### 1. Hosting on Heroku (10/13/2020)
+### 1. Hosting on Heroku (10/13/2020, 0.5 days)
 
 ### 2. New account creation, login, and guest/demo login (10/14/2020, 2 days)
   * Users can sign up, sign in, log out
