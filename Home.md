@@ -7,5 +7,5 @@ Welcome to the SoundCrowd wiki!
 + [MVP list](mvp-list)
 + [Schema](schema)
 + [Sample State](sample-state)
-+ [Frontend routes and components]
-+ [Backend routes]
++ [Frontend routes and components](frontend)
++ [Backend routes](backend)
