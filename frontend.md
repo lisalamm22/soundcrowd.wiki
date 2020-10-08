@@ -7,16 +7,18 @@ The following routes, defined in `App`, will render components between `NavBar` 
   + `SessionForm`
 + `/signup`
   + `SessionForm`
-+ `/music`
++ `/songs`
   + `SongIndex`
     + `SongIndexItem`
 + `/users/:userId`
   + `ProfileComponent`
   + `SongIndex`
     + `SongIndexItem`
-+ `/music/new`
++ `/songs/new`
   + `SongForm`
-+ `/music/:songId`
++ `/songs/:songId`
   + `SongShow`
   + `CommentIndex`
     + `CommentIndexItem`
++ `/songs/:songId/edit`
+  + `SongForm`
