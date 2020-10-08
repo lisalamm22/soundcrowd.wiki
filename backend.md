@@ -15,12 +15,12 @@
 + `DELETE /api/session` - log out
 
 ### `music`
-+ `GET /api/music` - returns relevant songs (filtered by `data`/`params`)
-+ `GET /api/music/:song_id` - returns a song page
-+ `POST /api/music` - upload a track
-+ `PATCH /api/music/:song_id` - edit a track and its information
-+ `DELETE /api/music/:song_id` - remove a track 
++ `GET /api/songs` - returns relevant songs (filtered by `data`/`params`)
++ `GET /api/songs/:song_id` - returns a song page
++ `POST /api/songs` - upload a track
++ `PATCH /api/songs/:song_id` - edit a track and its information
++ `DELETE /api/songs/:song_id` - remove a track 
 
 ### `comments`
-+ `POST /api/music/:song_id/comments` - comment on a song
-+ `DELETE /api/music/:song_id/:comment_id` - delete comment
++ `POST /api/songs/:song_id/comments` - comment on a song
++ `DELETE /api/songs/:song_id/:comment_id` - delete comment
