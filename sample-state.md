@@ -60,7 +60,8 @@
     },
   },
   ui: {
-    modal: true/false
+    modal: true/false,
+    currentSongId: 3,
   },
   errors: {
     login: ["Incorrect email/password combination"],
