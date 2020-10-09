@@ -1,5 +1,5 @@
 ## Frontend Routes
-The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
+The following routes, defined in `App`, will render components between `NavBar` and `Playbar`.
 
 + `/`
   + `Splash`
