@@ -22,5 +22,5 @@
 + `DELETE /api/songs/:song_id` - remove a track 
 
 ### `comments`
-+ `POST /api/songs/:song_id/comments` - comment on a song
-+ `DELETE /api/songs/:song_id/:comment_id` - delete comment
++ `POST /api/comments` - comment on a song
++ `DELETE /api/:comment_id` - delete comment
