@@ -16,11 +16,11 @@
 
 ### `music`
 + `GET /api/songs` - returns relevant songs (filtered by `data`/`params`)
-+ `GET /api/songs/:song_id` - returns a song page
++ `GET /api/songs/:id` - returns a song page
 + `POST /api/songs` - upload a track
-+ `PATCH /api/songs/:song_id` - edit a track and its information
-+ `DELETE /api/songs/:song_id` - remove a track 
++ `PATCH /api/songs/:id` - edit a track and its information
++ `DELETE /api/songs/:id` - remove a track 
 
 ### `comments`
 + `POST /api/comments` - comment on a song
-+ `DELETE /api/:comment_id` - delete comment
++ `DELETE /api/comments/:id` - delete comment
