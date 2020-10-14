@@ -2,7 +2,7 @@ Welcome to the SoundCrowd wiki!
 
 # SoundCrowd Design Documents
 
-[SoundCrowd Live]()
+[SoundCrowd Live](http://soundcrowd3.herokuapp.com/#/)
 
 + [MVP list](mvp-list)
 + [Schema](schema)
