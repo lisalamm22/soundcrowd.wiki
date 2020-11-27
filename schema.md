@@ -52,9 +52,9 @@
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
 | `song_id`    | integer   | not null, indexed, foreign key |
-| `author_id`  | integer   | not null, indexed, foreign key |
+| `liker_id`   | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-- `author_id` references `users`
+- `liker_id` references `users`
 - `song_id` references `songs`
